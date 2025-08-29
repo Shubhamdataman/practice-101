@@ -1,0 +1,16 @@
+{
+    "dashboard": {
+      "title": "What do you want to do?",
+      "selectLanguage": "Select Language"
+    },
+    "form": {
+      "userFormTitle": "User Form",
+      "name": "Name",
+      "email": "Email",
+      "submit": "Submit",
+      "contactFormTitle": "Contact Form",
+      "phone": "Phone",
+      "message": "Message"
+    }
+  }
+  

@@ -1,0 +1,16 @@
+{
+    "dashboard": {
+      "title": "आप क्या करना चाहते हैं?",
+      "selectLanguage": "भाषा चुनें"
+    },
+    "form": {
+      "userFormTitle": "उपयोगकर्ता फॉर्म",
+      "name": "नाम",
+      "email": "ईमेल",
+      "submit": "जमा करें",
+      "contactFormTitle": "संपर्क फॉर्म",
+      "phone": "फ़ोन",
+      "message": "संदेश"
+    }
+  }
+  
